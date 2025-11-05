@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  text-align: center;
+}
+
+.title {
+  font-size: 1.8rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.counter-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.counter-container:hover {
+  transform: translateY(-3px);
+}
+
+.counter-display {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #222;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.increment {
+  background: #4ade80; 
+  color: white;
+}
+
+.increment:hover {
+  background: #22c55e;
+}
+
+.decrement {
+  background: #f87171; 
+  color: white;
+}
+
+.decrement:hover {
+  background: #ef4444;
+}
+
+.reset {
+  background: #60a5fa; 
+  color: white;
+}
+
+.reset:hover {
+  background: #3b82f6;
+}
